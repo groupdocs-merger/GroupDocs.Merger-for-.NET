@@ -2,6 +2,9 @@
 
 [GroupDocs.Merger for .NET](https://products.groupdocs.com/merger/net) allows developers to merge several documents into one, split single document to multiple documents, reorder or replace document pages, change page orientation, manage document protection, render documents as images and more. 
 
+> **Use it from AI agents.** [GroupDocs.Merger MCP Server](https://products.groupdocs.com/merger/mcp/)
+> exposes this library to Claude, Cursor and GitHub Copilot as local tools: `dnx GroupDocs.Merger.Mcp --yes`.
+
 <p align="center">
 
   <a title="Download complete GroupDocs.Merger examples, plugins and showcase projects for .NET" href="https://github.com/groupdocs-merger/GroupDocs.Merger-for-.NET/archive/master.zip">
